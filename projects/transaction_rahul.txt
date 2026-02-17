@@ -1,0 +1,5 @@
+2025-12-31 23-18-55|checked balance|Balance : 7000
+2025-12-31 23-35-41|checked balance|Balance : 7000
+[2026-01-01 00:14:56] Checked Balance | Balance: ₹7000
+[2026-01-01 00:15:04] Withdrew ₹2000 | Balance: ₹5000
+[2026-01-01 00:15:12] Deposited ₹50000 | Balance: ₹55000

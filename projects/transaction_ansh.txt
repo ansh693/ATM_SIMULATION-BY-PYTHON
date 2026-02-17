@@ -1,0 +1,14 @@
+2025-12-31 19-27-02|checked balance|Balance : 5000
+2025-12-31 23-17-37|checked balance|Balance : 5000
+2025-12-31 23-17-50|deposited 1000|Balance : 6000
+2025-12-31 23-17-53|deposited 1000|Balance : 7000
+2025-12-31 23-18-15|deposited 2000|Balance : 9000
+2025-12-31 23-21-53|checked balance|Balance : 5000
+2025-12-31 23-26-23|checked balance|Balance : 5000
+2025-12-31 23-55-43|checked balance|Balance: 5000
+2025-12-31 23-55-50|withdrawal 20|Balance: 4980
+2025-12-31 23-55-53|checked balance|Balance: 4980
+[2026-01-01 00:16:15] Checked Balance | Balance: ₹5000
+[2026-01-01 00:16:24] Deposited ₹100000 | Balance: ₹105000
+[2026-01-01 00:35:19] Deposited ₹20000 | Balance: ₹25000
+  ansh |[2026-01-01 00:38:56] Withdrew ₹2000 | Balance: ₹3000
